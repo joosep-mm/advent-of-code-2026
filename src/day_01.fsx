@@ -8,7 +8,7 @@ let productOfFirstThree (xs: (string * int) list) =
     |> List.map (fun x -> x |> int)
     |> List.fold (fun agg x -> x * agg) 1
 
-let input = readFile "day_01_input.txt"
+let input = readFileLines "day_01_input.txt"
 
 let idAndCount: (string * int) list = input |> List.countBy id
 
