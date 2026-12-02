@@ -11,7 +11,7 @@ let getDistance (start: string) (finish: string) : int =
     let startIndex = waypoints |> List.findIndex (fun s -> s = start)
     let endIndex = waypoints |> List.findIndex (fun e -> e = finish)
     let distance = endIndex - startIndex
-    if (distance > 0) then distance else 6 + distance
+    if (distance > 0) then distance else (waypoints |> List.length) + distance
 
 let getTotalDistance (steps: string list) : int =
     steps
